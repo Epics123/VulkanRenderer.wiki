@@ -1,0 +1,1 @@
+This (possibly root) page will step through the rendering pipeline, discussing how it is implemented both specifically in our renderer and more generically in Vulkan.
